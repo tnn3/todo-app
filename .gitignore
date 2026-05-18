@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# Node / Vite
+node_modules/
+frontend/dist/
+*.local
+
+# IDE
+.vs/
+.vscode/
+*.swp

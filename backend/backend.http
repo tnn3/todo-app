@@ -1,0 +1,26 @@
+@backend_HostAddress = http://localhost:5087
+
+GET {{backend_HostAddress}}/api/todos
+Accept: application/json
+
+###
+
+POST {{backend_HostAddress}}/api/todos
+Content-Type: application/json
+
+{
+  "title": "Add a backend-powered task"
+}
+
+###
+
+PATCH {{backend_HostAddress}}/api/todos/1
+Content-Type: application/json
+
+{
+  "completed": true
+}
+
+###
+
+DELETE {{backend_HostAddress}}/api/todos/completed
