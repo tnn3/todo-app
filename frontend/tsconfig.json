@@ -18,5 +18,11 @@
     },
     "lib": ["ESNext", "DOM", "DOM.Iterable"]
   },
+  "contentMappers": [
+    {
+      "package": "@vue/content-mapper",
+      "extensions": [".vue"]
+    }
+  ],
   "include": ["src/**/*.ts", "src/**/*.d.ts", "src/**/*.vue", "env.d.ts"]
 }

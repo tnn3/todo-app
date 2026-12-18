@@ -34,9 +34,9 @@ async function requestJson<T>(url: string, init?: RequestInit): Promise<T> {
   const response = await fetch(url, {
     headers: {
       "Content-Type": "application/json",
-      ...init?.headers,
+      ...init?.headers
     },
-    ...init,
+    ...init
   })
 
   if (!response.ok) {
@@ -71,7 +71,7 @@ async function addTodo() {
   try {
     const todo = await requestJson<Todo>("/api/todos", {
       method: "POST",
-      body: JSON.stringify({ title }),
+      body: JSON.stringify({ title })
     })
     todos.value.unshift(todo)
     newTodo.value = ""
@@ -89,7 +89,7 @@ async function updateTodo(todo: Todo, event: Event) {
   try {
     const updatedTodo = await requestJson<Todo>(`/api/todos/${todo.id}`, {
       method: "PATCH",
-      body: JSON.stringify({ completed }),
+      body: JSON.stringify({ completed })
     })
     Object.assign(todo, updatedTodo)
   } catch (e) {

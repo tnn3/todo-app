@@ -19,11 +19,7 @@ import TodoApp from "./components/TodoApp.vue"
 
 body {
   min-height: 100vh;
-  font-family:
-    "Segoe UI",
-    system-ui,
-    -apple-system,
-    sans-serif;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
   color: #e0e0e0;
   background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
 }
